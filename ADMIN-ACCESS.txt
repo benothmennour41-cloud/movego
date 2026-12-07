@@ -1,0 +1,8 @@
+ACCÈS ADMINISTRATEUR MOVEGO
+
+Les identifiants de démonstration sont communiqués séparément au propriétaire du projet.
+Ne partagez pas ce fichier du projet avec des tiers si vous souhaitez garder les accès privés.
+
+IMPORTANT : ce projet est une maquette front-end. Les identifiants de démonstration sont
+présents dans le JavaScript et peuvent être retrouvés par une personne ayant accès au code.
+Pour un vrai déploiement, utilisez Supabase Auth et Row Level Security côté serveur.
