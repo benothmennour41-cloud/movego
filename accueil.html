@@ -1,4 +1,32 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nos véhicules | MoveGo</title><link rel="stylesheet" href="css/style.css"></head><body data-page="catalogue">
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nos véhicules | MoveGo</title><link rel="stylesheet" href="css/style.css"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "Vélo électrique City",
+      "description": "Location de vélo électrique à Sousse",
+      "offers": {
+        "@type": "Offer",
+        "price": "10",
+        "priceCurrency": "TND",
+        "businessFunction": "https://schema.org/LeaseOut"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Trottinette électrique",
+      "description": "Location de trottinette électrique à Sousse",
+      "offers": {
+        "@type": "Offer",
+        "price": "8",
+        "priceCurrency": "TND",
+        "businessFunction": "https://schema.org/LeaseOut"
+      }
+    }
+  ]
+}
+</script></head><body data-page="catalogue">
 <header class="site-header"><a class="brand" href="index.html"><img class="brand-logo" src="assets/movego-logo.png" alt="Logo MoveGo"></a><nav><a href="index.html">Accueil</a><a class="active" href="accueil.html">Nos véhicules</a><a href="stations.html">Stations</a><a href="reservation.html">Réservation</a></nav><div class="header-actions"><a class="icon-link" href="panier.html">Panier <span id="cart-count" class="count">0</span></a><a class="btn btn-dark btn-small" href="connexion.html">Mon compte</a></div><button class="menu-toggle" aria-label="Ouvrir le menu">☰</button></header>
 <main class="page-wrap"><div class="page-intro"><span class="eyebrow">NOTRE FLOTTE</span><h1>Choisissez votre <em>compagnon de route.</em></h1><p>Des véhicules sélectionnés pour rendre vos déplacements plus simples.</p></div><div class="filters"><div class="search-box">⌕ <input id="vehicle-search" placeholder="Rechercher un véhicule..." aria-label="Rechercher"></div><select id="type-filter" aria-label="Filtrer par type"><option value="all">Tous les véhicules</option><option value="Vélo">Vélos</option><option value="Trottinette">Trottinettes</option></select></div><div id="vehicle-list" class="vehicle-grid catalog-grid"></div></main>
 <footer class="footer">
